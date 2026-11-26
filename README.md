@@ -1,66 +1,103 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
-
 <p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+  <img src="banner.svg" width="100%" alt="Royal Barber"/>
 </p>
 
-## About Laravel
+<p align="center">
+  <img src="https://img.shields.io/badge/PHP-8.0-000000?style=for-the-badge&logo=php&logoColor=FF6D24"/>
+  <img src="https://img.shields.io/badge/Laravel-9-000000?style=for-the-badge&logo=laravel&logoColor=FF6D24"/>
+  <img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=FF6D24"/>
+  <img src="https://img.shields.io/badge/Bootstrap-000000?style=for-the-badge&logo=bootstrap&logoColor=FF6D24"/>
+</p>
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+---
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## <img src="https://img.shields.io/badge/-%20-FF6D24?style=flat-square" height="15" align="absmiddle"/> Sobre o projeto
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+O **Royal Barber** é uma aplicação web completa para barbearias, desenvolvida em **Laravel**. Ela une o site institucional da barbearia a um sistema interno de gestão, com **agendamento online**, controle de **serviços, horários, produtos e vendas**, e painéis específicos para cada perfil de usuário.
 
-## Learning Laravel
+---
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## <img src="https://img.shields.io/badge/-%20-FF6D24?style=flat-square" height="15" align="absmiddle"/> Funcionalidades
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+**Site institucional**
+- Páginas de início, sobre, cortes e serviços (barba, coloração, cuidados e tratamento)
+- Página de contato
+- Cadastro e login de clientes
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains over 2000 video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+**Painel do gerente**
+- Cadastro e edição de funcionários (barbeiros)
+- Gestão de serviços, com ativação e desativação
+- Gestão de horários de atendimento
+- Controle de produtos e alerta de itens esgotados
+- Registro de vendas
+- Gestão de clientes (ativar e desativar) e visão geral dos agendamentos
 
-## Laravel Sponsors
+**Painel do barbeiro**
+- Agenda de compromissos
+- Registro de vendas e atendimentos
+- Edição de perfil
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the Laravel [Patreon page](https://patreon.com/taylorotwell).
+**Painel do cliente**
+- Agendamento com calendário e consulta de horários e barbeiros disponíveis
+- Lista de compromissos marcados
+- Edição de perfil
 
-### Premium Partners
+**Recursos técnicos**
+- Controle de acesso por perfil via middleware (`gerente`, `barbeiro`, `cliente`)
+- Registro de log de acessos
+- Envio de e-mails de confirmação de agendamento para cliente e funcionário
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Cubet Techno Labs](https://cubettech.com)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[Many](https://www.many.co.uk)**
-- **[Webdock, Fast VPS Hosting](https://www.webdock.io/en)**
-- **[DevSquad](https://devsquad.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[OP.GG](https://op.gg)**
-- **[WebReinvent](https://webreinvent.com/?utm_source=laravel&utm_medium=github&utm_campaign=patreon-sponsors)**
-- **[Lendio](https://lendio.com)**
+---
 
-## Contributing
+## <img src="https://img.shields.io/badge/-%20-FF6D24?style=flat-square" height="15" align="absmiddle"/> Identidade visual
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+| Cor | Hex | Uso |
+|:---:|:---:|:---|
+| <img src="https://img.shields.io/badge/-%20%20%20%20%20%20-FF6D24?style=flat-square"/> | `#FF6D24` | Cor principal (destaques, botões) |
+| <img src="https://img.shields.io/badge/-%20%20%20%20%20%20-D35C20?style=flat-square"/> | `#D35C20` | Variação para hover |
+| <img src="https://img.shields.io/badge/-%20%20%20%20%20%20-000000?style=flat-square"/> | `#000000` | Fundo e contraste |
+| <img src="https://img.shields.io/badge/-%20%20%20%20%20%20-FFFFFF?style=flat-square"/> | `#FFFFFF` | Textos e fundos claros |
 
-## Code of Conduct
+**Tipografia:** Roboto
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+---
 
-## Security Vulnerabilities
+## <img src="https://img.shields.io/badge/-%20-FF6D24?style=flat-square" height="15" align="absmiddle"/> Como executar
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+**Pré-requisitos:** PHP 8.0+, Composer e MySQL.
 
-## License
+```bash
+# Clonar o repositório
+git clone https://github.com/GustavoHermogenes/RoyalBarber.git
+cd RoyalBarber
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+# Instalar as dependências
+composer install
+
+# Configurar o ambiente
+cp .env.example .env
+php artisan key:generate
+# Ajuste as credenciais do banco de dados e do e-mail no arquivo .env
+
+# Criar as tabelas
+php artisan migrate
+
+# Iniciar o servidor
+php artisan serve
+```
+
+A aplicação estará disponível em `http://localhost:8000`.
+
+---
+
+## <img src="https://img.shields.io/badge/-%20-FF6D24?style=flat-square" height="15" align="absmiddle"/> Autor
+
+<p>
+  <b>Gustavo Hermogenes</b> — Desenvolvedor Full Stack<br/><br/>
+  <a href="https://github.com/GustavoHermogenes" target="_blank"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FF6D24"/></a>
+  <a href="https://www.linkedin.com/in/gustavohermogenes/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=FF6D24"/></a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6D24,100:000000&height=100&section=footer" width="100%"/>
+</p>
